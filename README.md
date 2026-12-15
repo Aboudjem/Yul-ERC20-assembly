@@ -1,7 +1,7 @@
 [![Solidity 0.8.19](https://img.shields.io/badge/Solidity-0.8.19-blue)](https://soliditylang.org/)
 [![Yul](https://img.shields.io/badge/-Yul-9cf)](https://solidity.readthedocs.io/en/latest/yul.html)
 [![Assembly](https://img.shields.io/badge/-Assembly-orange)](https://en.wikipedia.org/wiki/Assembly_language)
-[![Foundry](https://img.shields.io/badge/Foundry-yellow)](https://example.com/foundry)
+[![Foundry](https://img.shields.io/badge/Foundry-yellow)](https://book.getfoundry.sh/)
 [![Twitter: @adamboudj](https://img.shields.io/twitter/follow/adamboudj.svg?style=social)](https://twitter.com/adamboudj)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
@@ -16,7 +16,6 @@ Welcome to the **Yul-ERC20-Assembly** repository, a high-performance, low-level 
 
 The Yul-ERC20-Assembly project is a groundbreaking implementation of an ERC20 token contract that utilizes inline Yul Assembly to maximize performance and reduce gas costs. As an amazing and skilled Solidity EVM developer, I've crafted this repository to showcase a unique and efficient approach to token contract development. :muscle:
 
-![Low-level coding](https://media.giphy.com/media/xT9IgiMbZIuiRZv3JC/giphy.gif)
 
 ## :zap: Features
 
