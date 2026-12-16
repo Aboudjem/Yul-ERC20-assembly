@@ -16,7 +16,6 @@ Welcome to the **Yul-ERC20-Assembly** repository, a high-performance, low-level 
 
 The Yul-ERC20-Assembly project is a groundbreaking implementation of an ERC20 token contract that utilizes inline Yul Assembly to maximize performance and reduce gas costs. As an amazing and skilled Solidity EVM developer, I've crafted this repository to showcase a unique and efficient approach to token contract development. :muscle:
 
-
 ## :zap: Features
 
 - High-performance token contract using Yul Assembly :racing_car:
@@ -76,4 +75,4 @@ A big shoutout to the creator of this repository (me) for their passion and dedi
 
 ## :memo: License
 
-This project is licensed under the [MIT License](https://chat.openai.com/c/LICENSE).
+This project is licensed under the [MIT License](LICENSE).
